@@ -20,13 +20,12 @@ END PUTC;
 CALL PUTC(CR);
 ```
 
-## Try it in VS Code
+## Install
 
-The extension is not in the Marketplace. Clone the repository into the
-extensions folder and restart VS Code:
+Search for `alexander-demin.vscode-plm` in the Extensions view of VS Code, or run:
 
 ```bash
-git clone https://github.com/begoon/vscode-plm ~/.vscode/extensions/begoon.vscode-plm
+code --install-extension alexander-demin.vscode-plm
 ```
 
 ## Tests
@@ -34,7 +33,10 @@ git clone https://github.com/begoon/vscode-plm ~/.vscode/extensions/begoon.vscod
 ```bash
 bun install
 bun test
+bun run package    # builds plm.vsix
 ```
+
+Releases are described in [RELEASING.md](https://github.com/begoon/vscode-plm/blob/main/RELEASING.md).
 
 ## License
 

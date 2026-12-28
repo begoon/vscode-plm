@@ -3,10 +3,20 @@
     "displayName": "PL/M",
     "description": "Syntax highlighting for PL/M, Intel's language for the 8080 and 8086",
     "version": "0.1.0",
-    "publisher": "begoon",
+    "publisher": "alexander-demin",
     "license": "MIT",
-    "repository": { "type": "git", "url": "git+https://github.com/begoon/vscode-plm.git" },
-    "engines": { "vscode": "^1.75.0" },
+    "icon": "icon.png",
+    "galleryBanner": {
+        "color": "#10261c",
+        "theme": "dark"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/begoon/vscode-plm.git"
+    },
+    "engines": {
+        "vscode": "^1.75.0"
+    },
     "categories": ["Programming Languages"],
     "keywords": ["plm", "pl/m", "plm80", "plm86", "8080", "cp/m"],
     "contributes": {
@@ -19,10 +29,17 @@
             }
         ],
         "grammars": [
-            { "language": "plm", "scopeName": "source.plm", "path": "./syntaxes/plm.tmLanguage.json" }
+            {
+                "language": "plm",
+                "scopeName": "source.plm",
+                "path": "./syntaxes/plm.tmLanguage.json"
+            }
         ]
     },
-    "scripts": { "test": "bun test" },
+    "scripts": {
+        "test": "bun test",
+        "package": "npx --yes @vscode/vsce@4.1.1 package --no-dependencies --out plm.vsix"
+    },
     "devDependencies": {
         "vscode-oniguruma": "^2.0.1",
         "vscode-textmate": "^9.2.0"

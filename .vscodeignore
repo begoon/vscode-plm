@@ -3,3 +3,5 @@ test/**
 node_modules/**
 bun.lock
 .gitignore
+RELEASING.md
+*.vsix
